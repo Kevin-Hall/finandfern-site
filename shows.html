@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Show · Fin &amp; Fern</title>
+<meta name="description" content="Every week Fin &amp; Fern keepers enter their best tank in a themed show. See this week's theme and last week's winners.">
+<meta name="theme-color" content="#f4f4f6">
+<link rel="canonical" href="https://finandfern.app/shows.html">
+<meta property="og:title" content="The Fin &amp; Fern Weekly Show">
+<meta property="og:description" content="This week's theme and last week's winning tanks.">
+<meta property="og:image" content="https://finandfern.app/img/share.jpg">
+<meta property="og:url" content="https://finandfern.app/shows.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6826121169">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;family=Pixelify+Sans:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f4f4f6;color:#141216;font-family:Nunito, ui-rounded, 'SF Pro Rounded', system-ui, sans-serif;font-weight:600;line-height:1.6}
+a{color:#141216}a:hover{color:#c4652f}
+header{position:sticky;top:0;z-index:20;background:rgba(244,244,246,.7);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
+.bar{max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:-.02em}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand span span{color:#e0743a}
+.get{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:#141216;color:#fff;text-decoration:none;font-weight:900;font-size:14px;white-space:nowrap}
+.get:hover{color:#fff;background:#2c2830}
+.tag{display:inline-block;font-family:'Pixelify Sans',ui-rounded,sans-serif;font-weight:600;font-size:14px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;background:#c9e6f7;margin-bottom:20px}
+footer{max-width:1160px;margin:0 auto;padding:36px 24px 48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;font-size:14px;font-weight:800}
+footer div{display:flex;align-items:center;gap:10px;color:#6b6670}
+footer img{width:30px;height:30px;border-radius:8px}
+footer nav{display:flex;gap:24px}
+[aria-current=page]{color:#c4652f}
+main{max-width:1000px;margin:0 auto;padding:56px 24px 96px}
+h1{margin:0 0 16px;font-weight:900;font-size:clamp(44px,8vw,84px);line-height:.94;letter-spacing:-.05em}
+.lede{margin:0 0 40px;font-size:19px;font-weight:700;color:#6b6670;max-width:620px}
+h2{margin:0;font-weight:900;font-size:clamp(30px,5vw,44px);line-height:1.02;letter-spacing:-.04em}
+.pix{font-family:'Pixelify Sans',ui-rounded,sans-serif;font-weight:600;letter-spacing:.08em;font-size:14px}
+.now{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin:0 0 72px}
+.card{background:#fff;border-radius:34px;padding:clamp(24px,4vw,40px)}
+.now .card h2{font-size:clamp(40px,7vw,72px);letter-spacing:-.05em;margin:18px 0 12px}
+.now p{margin:0;font-size:18px;font-weight:700;color:#4d4853;max-width:420px}
+.chip{display:inline-block;padding:7px 14px;border-radius:999px;background:#ffe7a3}
+.clock{display:flex;flex-direction:column;justify-content:space-between;gap:24px;background:#141216;color:#fff}
+.clock .pix{color:#a39cab}
+.count{display:flex;gap:10px}
+.count div{flex:1;background:#26222b;border-radius:20px;padding:16px 6px 12px;text-align:center}
+.count b{display:block;font-weight:900;font-size:clamp(30px,5vw,46px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.count span{display:block;margin-top:6px;font-size:12px;font-weight:800;color:#a39cab;text-transform:uppercase;letter-spacing:.08em}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 26px;border-radius:999px;background:#fff;color:#141216;text-decoration:none;font-weight:900;font-size:17px}
+.btn:hover{background:#ffe7a3;color:#141216}
+.sechead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin:0 0 22px}
+.sechead p{margin:8px 0 0;font-size:17px;font-weight:800;color:#6b6670}
+.sechead p b{color:#e0743a}
+.weeks{display:flex;gap:8px;flex-wrap:wrap}
+.weeks button{font:inherit;font-weight:800;font-size:14px;height:40px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:#141216;cursor:pointer}
+.weeks button[aria-pressed=true]{background:#141216;color:#fff}
+.podium{display:grid;grid-template-columns:1fr 1.22fr 1fr;gap:16px;align-items:end;margin:0 0 16px}
+.win{position:relative;background:#fff;border-radius:30px;padding:12px 12px 20px;min-width:0}
+.win.p1{order:2}.win.p2{order:1}.win.p3{order:3}
+.win img,.row img,.pc img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;background:#ece8e1}
+.medal{position:absolute;top:2px;left:2px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;border:4px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.p1 .medal{width:58px;height:58px;font-size:28px}
+.m1{background:#d9a21e}.m2{background:#8f9aa3}.m3{background:#b8743a}
+.win h3{margin:14px 8px 2px;font-weight:900;font-size:clamp(17px,2.4vw,24px);line-height:1.1;letter-spacing:-.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.win small{display:block;margin:0 8px 12px;font-size:15px;font-weight:700;color:#6b6670;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 8px}
+.pill{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 12px;border-radius:999px;background:#f4f4f6;font-size:13px;font-weight:900;white-space:nowrap}
+.pill.h{background:#fde3ea;color:#c2436b}
+.pc{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;background:#fde3ea;border-radius:30px;padding:14px;margin:0 0 16px}
+.pc h3{margin:6px 0 2px;font-weight:900;font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.pc small{font-size:15px;font-weight:700;color:#8a4a5e}
+.pc .pix{color:#c2436b}
+.rest{background:#fff;border-radius:30px;padding:10px 12px}
+.row{display:grid;grid-template-columns:34px 76px 1fr auto;gap:14px;align-items:center;padding:8px 10px;border-radius:18px}
+.row+.row{border-top:2px solid #f4f4f6}
+.row img{border-radius:12px}
+.row i{font-style:normal;font-weight:900;font-size:17px;color:#a39cab;text-align:center}
+.row b{display:block;font-weight:900;font-size:16px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row small{display:block;font-size:14px;font-weight:700;color:#6b6670;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row div{min-width:0}
+.count2{margin:18px 4px 0;font-size:15px;font-weight:800;color:#6b6670}
+.sample{display:none;margin:0 0 20px;padding:12px 18px;border-radius:18px;background:#ffe7a3;font-weight:800;font-size:15px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:72px 0 0}
+.how .card{border-radius:30px;padding:26px}
+.how h3{margin:14px 0 6px;font-weight:900;font-size:22px;letter-spacing:-.03em}
+.how p{margin:0;font-size:16px;font-weight:700;color:#4d4853}
+.empty{background:#fff;border-radius:30px;padding:40px;text-align:center;font-weight:800;color:#6b6670}
+@media (max-width:760px){.now{grid-template-columns:1fr}.podium{grid-template-columns:1fr 1fr}.win.p1{grid-column:1/-1;order:0}.how{grid-template-columns:1fr}.pc{grid-template-columns:110px 1fr}main{padding-top:36px}}
+@media (prefers-reduced-motion:no-preference){.win,.pc,.rest{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}.win.p1{animation-delay:.05s}.win.p3{animation-delay:.1s}@keyframes rise{from{opacity:0;transform:translateY(18px)}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="34" height="34"><span>Fin <span>&amp;</span> Fern</span></a>
+    <a class="get" href="https://apps.apple.com/app/id6826121169">Get the app</a>
+  </div>
+</header>
+<main>
+<span class="tag pix" style="background:#ffe7a3">WEEKLY SHOW</span>
+<h1>One theme. Every week.</h1>
+<p class="lede">Keepers enter their best tank, the judges score it, and players give hearts to the ones they love. A new show opens every Monday.</p>
+<section class="now" aria-label="This week">
+  <div class="card"><span class="chip pix" id="left">THIS WEEK</span><h2 id="theme">&nbsp;</h2><p id="themeD"></p></div>
+  <div class="card clock"><div><span class="pix">THE SHOW CLOSES IN</span><div class="count" style="margin-top:14px" aria-live="off"><div><b id="cd">0</b><span>days</span></div><div><b id="ch">00</b><span>hours</span></div><div><b id="cm">00</b><span>min</span></div></div></div><a class="btn" href="https://apps.apple.com/app/id6826121169">Enter your tank</a></div>
+</section>
+<section aria-label="Winners">
+  <p class="sample" id="sample">Sample tanks for the preview. Real results appear here after the first weekly snapshot.</p>
+  <div class="sechead"><div><h2 id="wTitle">Last week's winners</h2><p><b id="wTheme"></b> <span id="wDates"></span></p></div><div class="weeks" id="weeks" role="group" aria-label="Week"></div></div>
+  <div id="res"></div>
+</section>
+<section class="how" aria-label="How it works">
+  <div class="card"><span class="tag pix" style="background:#c9e6f7;margin:0">1</span><h3>Build to the theme</h3><p>Each week asks for something different: a stone garden, a jungle, a shrimp colony, a perfect lawn.</p></div>
+  <div class="card"><span class="tag pix" style="background:#d6efc7;margin:0">2</span><h3>The judges score it</h3><p>Balance, depth, health and how well the tank fits the theme. Your best score of the week counts.</p></div>
+  <div class="card"><span class="tag pix" style="background:#fde3ea;margin:0">3</span><h3>Players give hearts</h3><p>Everyone has three hearts a week. The most loved tanks win People's Choice.</p></div>
+</section>
+</main>
+<footer>
+  <div><img src="img/icon.png" alt="" width="30" height="30"><span>Fin &amp; Fern · Made by Kevin Hall</span></div>
+  <nav aria-label="Footer">
+    <a href="shows.html" aria-current="page">Weekly Show</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+  </nav>
+</footer>
+<script src="shows/shows.js"></script>
+<script>
+(function(){ const S = FFShows, $ = id => document.getElementById(id), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const now = S.weekNo(), th = S.theme(now); $('theme').textContent = th.name; $('themeD').textContent = th.d;
+  const tick = () => { const ms = Math.max(0, S.weekEnd(now) - Date.now()), d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60; $('cd').textContent = d; $('ch').textContent = String(h).padStart(2, '0'); $('cm').textContent = String(m).padStart(2, '0'); const days = Math.max(1, Math.ceil(ms / 864e5)); $('left').textContent = 'THIS WEEK \u00b7 ' + days + (days === 1 ? ' DAY LEFT' : ' DAYS LEFT'); if (S.weekNo() !== now) location.reload(); };
+  tick(); setInterval(tick, 20000);
+  const pic = r => { const im = el('img'); im.alt = r.tank + ', a tank by ' + r.keeper; im.loading = 'lazy'; im.width = 640; im.height = 480; if (r.img) im.src = r.img; return im; };
+  const pill = (t, c) => el('span', 'pill' + (c ? ' ' + c : ''), t);
+  function show(s, latest){ const R = $('res'); R.textContent = ''; $('wTitle').textContent = s.week === now - 1 ? "Last week's winners" : 'Winners'; $('wTheme').textContent = s.themeName; $('wDates').textContent = S.dates(s); $('sample').style.display = s.sample ? 'block' : 'none';
+    if (!s.top.length){ R.appendChild(el('div', 'empty', 'No tanks were shown that week.')); return; }
+    const pod = el('div', 'podium'); s.top.slice(0, 3).forEach(r => { const w = el('article', 'win p' + r.place), sc = pill(r.score + ' points'); sc.style.background = S.TIERC[r.tier] || '#f4f4f6'; const meta = el('div', 'meta'); meta.append(sc); if (S.TIERN[r.tier]) meta.append(pill(S.TIERN[r.tier])); if (r.hearts) meta.append(pill('\u2665 ' + r.hearts, 'h')); w.append(pic(r), el('span', 'medal m' + r.place, r.place), el('h3', '', r.keeper), el('small', '', r.tank), meta); pod.appendChild(w); }); R.appendChild(pod);
+    if (s.people.length){ const r = s.people[0], p = el('article', 'pc'), tx = el('div'); tx.append(el('span', 'pix', "PEOPLE'S CHOICE"), el('h3', '', r.keeper), el('small', '', r.tank + ' \u00b7 \u2665 ' + r.hearts + (r.hearts === 1 ? ' heart' : ' hearts'))); p.append(pic(r), tx); R.appendChild(p); }
+    if (s.top.length > 3){ const rest = el('div', 'rest'); s.top.slice(3).forEach(r => { const row = el('div', 'row'), tx = el('div'), sc = pill(String(r.score)); sc.style.background = S.TIERC[r.tier] || '#f4f4f6'; tx.append(el('b', '', r.keeper), el('small', '', r.tank)); row.append(el('i', '', r.place), pic(r), tx, sc); rest.appendChild(row); }); R.appendChild(rest); }
+    R.appendChild(el('p', 'count2', s.entries + (s.entries === 1 ? ' tank entered.' : ' tanks entered.'))); }
+  S.index().then(ix => { const W = $('weeks'), pick = wk => { for (const b of W.children) b.setAttribute('aria-pressed', b.dataset.w == wk); S.week(wk).then(s => show(s)); try { history.replaceState(null, '', wk === ix.latest ? location.pathname : '#w' + wk); } catch (e){} };
+    ix.weeks.slice(0, 8).forEach(wk => { const b = el('button', '', ''); b.dataset.w = wk; b.type = 'button'; b.onclick = () => pick(wk); W.appendChild(b); S.week(wk).then(s => { b.textContent = s.themeName; b.title = S.dates(s); }); }); if (ix.weeks.length < 2) W.style.display = 'none';
+    const h = +(location.hash.match(/^#w(\d+)$/) || [])[1]; pick(ix.weeks.includes(h) ? h : ix.latest); })
+   .catch(() => { $('wTitle').textContent = 'Winners'; $('res').appendChild(el('div', 'empty', 'The first results will appear here when this week closes.')); });
+})();
+</script>
+</body>
+</html>

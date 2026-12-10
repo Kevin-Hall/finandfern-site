@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "week": 2969,
+ "theme": "jungle",
+ "themeName": "Nature Jungle",
+ "from": "2026-11-23",
+ "to": "2026-11-29",
+ "entries": 10,
+ "names": "keeper",
+ "top": [
+  {
+   "place": 1,
+   "keeper": "Keeper 3656",
+   "tank": "Green valley",
+   "score": 97,
+   "tier": 4,
+   "level": 12,
+   "fish": 9,
+   "hearts": 5,
+   "img": "shows/sample/img/w2969-136008e5.jpg"
+  },
+  {
+   "place": 2,
+   "keeper": "Keeper 6635",
+   "tank": "River bank",
+   "score": 93,
+   "tier": 4,
+   "level": 36,
+   "fish": 9,
+   "hearts": 1,
+   "img": "shows/sample/img/w2969-b84b3c41.jpg"
+  },
+  {
+   "place": 3,
+   "keeper": "Keeper 8266",
+   "tank": "Tall glass",
+   "score": 90,
+   "tier": 4,
+   "level": 47,
+   "fish": 9,
+   "hearts": 7,
+   "img": "shows/sample/img/w2969-4c7e725c.jpg"
+  },
+  {
+   "place": 4,
+   "keeper": "Keeper 7644",
+   "tank": "Tea tray",
+   "score": 86,
+   "tier": 3,
+   "level": 8,
+   "fish": 7,
+   "hearts": 4,
+   "img": "shows/sample/img/w2969-24c85cc2.jpg"
+  },
+  {
+   "place": 5,
+   "keeper": "Keeper 1176",
+   "tank": "Fern gully",
+   "score": 80,
+   "tier": 3,
+   "level": 31,
+   "fish": 9,
+   "hearts": 2,
+   "img": "shows/sample/img/w2969-8ee9b98d.jpg"
+  },
+  {
+   "place": 6,
+   "keeper": "Keeper 1993",
+   "tank": "Three stones",
+   "score": 77,
+   "tier": 2,
+   "level": 22,
+   "fish": 9,
+   "hearts": 0,
+   "img": "shows/sample/img/w2969-f006b0fa.jpg"
+  },
+  {
+   "place": 7,
+   "keeper": "Keeper 5288",
+   "tank": "Stone garden",
+   "score": 72,
+   "tier": 2,
+   "level": 41,
+   "fish": 9,
+   "hearts": 3,
+   "img": "shows/sample/img/w2969-58ee8a68.jpg"
+  },
+  {
+   "place": 8,
+   "keeper": "Keeper 9820",
+   "tank": "Wild corner",
+   "score": 66,
+   "tier": 2,
+   "level": 28,
+   "fish": 7,
+   "hearts": 0,
+   "img": "shows/sample/img/w2969-e2d99ad5.jpg"
+  },
+  {
+   "place": 9,
+   "keeper": "Keeper 8648",
+   "tank": "Rice steps",
+   "score": 60,
+   "tier": 1,
+   "level": 19,
+   "fish": 9,
+   "hearts": 1,
+   "img": "shows/sample/img/w2969-2958f435.jpg"
+  },
+  {
+   "place": 10,
+   "keeper": "Keeper 9311",
+   "tank": "Little isle",
+   "score": 54,
+   "tier": 1,
+   "level": 53,
+   "fish": 9,
+   "hearts": 0,
+   "img": "shows/sample/img/w2969-1abf1341.jpg"
+  }
+ ],
+ "people": [
+  {
+   "place": 1,
+   "keeper": "Keeper 8266",
+   "tank": "Tall glass",
+   "score": 90,
+   "tier": 4,
+   "level": 47,
+   "fish": 9,
+   "hearts": 7,
+   "img": "shows/sample/img/w2969-4c7e725c.jpg"
+  },
+  {
+   "place": 2,
+   "keeper": "Keeper 3656",
+   "tank": "Green valley",
+   "score": 97,
+   "tier": 4,
+   "level": 12,
+   "fish": 9,
+   "hearts": 5,
+   "img": "shows/sample/img/w2969-136008e5.jpg"
+  },
+  {
+   "place": 3,
+   "keeper": "Keeper 7644",
+   "tank": "Tea tray",
+   "score": 86,
+   "tier": 3,
+   "level": 8,
+   "fish": 7,
+   "hearts": 4,
+   "img": "shows/sample/img/w2969-24c85cc2.jpg"
+  }
+ ],
+ "made": "2026-12-10T06:32:13.522Z",
+ "sample": true
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show Studio · Fin &amp; Fern</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4f4f6">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;family=Pixelify+Sans:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f4f4f6;color:#141216;font-family:Nunito, ui-rounded, 'SF Pro Rounded', system-ui, sans-serif;font-weight:600;line-height:1.6}
+a{color:#141216}a:hover{color:#c4652f}
+header{position:sticky;top:0;z-index:20;background:rgba(244,244,246,.7);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
+.bar{max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:-.02em}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand span span{color:#e0743a}
+.get{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:#141216;color:#fff;text-decoration:none;font-weight:900;font-size:14px;white-space:nowrap}
+.get:hover{color:#fff;background:#2c2830}
+.tag{display:inline-block;font-family:'Pixelify Sans',ui-rounded,sans-serif;font-weight:600;font-size:14px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;background:#c9e6f7;margin-bottom:20px}
+main{max-width:1320px;margin:0 auto;padding:36px 24px 96px;display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start}
+h1{margin:0 0 6px;font-weight:900;font-size:40px;line-height:1;letter-spacing:-.05em}
+.lede{margin:0 0 22px;font-size:15px;font-weight:700;color:#6b6670}
+.panel{position:sticky;top:84px;background:#fff;border-radius:30px;padding:24px}
+.panel h2{margin:22px 0 10px;font-family:'Pixelify Sans',ui-rounded,sans-serif;font-weight:600;font-size:13px;letter-spacing:.1em;color:#6b6670}
+.panel h2:first-of-type{margin-top:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.go{font:inherit;font-weight:800;font-size:14px;height:40px;padding:0 15px;border:0;border-radius:999px;background:#f4f4f6;color:#141216;cursor:pointer}
+.seg button[aria-pressed=true]{background:#141216;color:#fff}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;font-size:15px;padding:8px 0}
+.sw input{width:22px;height:22px;accent-color:#141216}
+.go{display:flex;align-items:center;justify-content:center;width:100%;height:52px;margin-top:22px;background:#141216;color:#fff;font-weight:900;font-size:16px}
+.go:hover{background:#2c2830}
+.go.alt{background:#f4f4f6;color:#141216;margin-top:8px}
+.note{margin:14px 0 0;font-size:13px;font-weight:700;color:#6b6670}
+.warn{display:none;margin:0 0 16px;padding:12px 16px;border-radius:16px;background:#ffe7a3;font-weight:800;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+figure{margin:0;background:#fff;border-radius:24px;padding:12px}
+figure canvas{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font-weight:900;font-size:14px;padding:0 4px}
+figcaption button{font:inherit;font-weight:800;font-size:13px;height:34px;padding:0 14px;border:0;border-radius:999px;background:#f4f4f6;cursor:pointer}
+.cap{margin-top:28px;background:#fff;border-radius:30px;padding:24px}
+.cap h3{margin:0 0 12px;font-weight:900;font-size:22px;letter-spacing:-.03em;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cap textarea{width:100%;min-height:250px;border:0;border-radius:18px;background:#f4f4f6;padding:16px;font:inherit;font-weight:700;font-size:15px;line-height:1.5;color:#141216;resize:vertical}
+.cap button{font:inherit;font-weight:800;font-size:14px;height:38px;padding:0 16px;border:0;border-radius:999px;background:#141216;color:#fff;cursor:pointer}
+@media (max-width:900px){main{grid-template-columns:1fr}.panel{position:static}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="34" height="34"><span>Fin <span>&amp;</span> Fern</span></a>
+    <a class="get" href="shows.html">Weekly Show page</a>
+  </div>
+</header>
+<main>
+<aside class="panel">
+  <h1>Show Studio</h1>
+  <p class="lede">Pictures and a caption for any finished week.</p>
+  <h2>WEEK</h2><div class="seg" id="weeks"></div>
+  <h2>SIZE</h2><div class="seg" id="formats"></div>
+  <h2>LOOK</h2><div class="seg" id="styles"></div>
+  <h2>SHOW</h2>
+  <label class="sw">Keeper names<input type="checkbox" id="names" checked></label>
+  <label class="sw">Scores<input type="checkbox" id="scores" checked></label>
+  <button class="go" id="zip" type="button">Download all (zip)</button>
+  <button class="go alt" id="each" type="button">Download one by one</button>
+  <p class="note" id="note"></p>
+</aside>
+<section>
+  <p class="warn" id="warn">These are sample tanks, not real results. Do not post them.</p>
+  <div class="grid" id="grid"></div>
+  <div class="cap"><h3>Caption <button id="copy" type="button">Copy</button></h3><textarea id="cap" spellcheck="true"></textarea></div>
+</section>
+</main>
+<script src="shows/shows.js"></script>
+<script>
+(function(){ const S = FFShows, $ = id => document.getElementById(id), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const st = {week: null, format: 'story', style: 'clean', names: true, scores: true}; let made = [], snap = null, run = 0;
+  try { Object.assign(st, JSON.parse(localStorage.getItem('ff.studio') || '{}'), {week: null}); } catch (e){}
+  const save = () => { try { localStorage.setItem('ff.studio', JSON.stringify({format: st.format, style: st.style, names: st.names, scores: st.scores})); } catch (e){} };
+  const seg = (host, list, key) => { host.textContent = ''; for (const [k, label] of list){ const b = el('button', '', label); b.type = 'button'; b.setAttribute('aria-pressed', st[key] === k); b.onclick = () => { st[key] = k; save(); for (const q of host.children) q.setAttribute('aria-pressed', q === b); render(); }; host.appendChild(b); } };
+  const fname = k => `fin-and-fern-show-w${snap.week}-${st.format}-${k}.png`;
+  const blobOf = c => new Promise(res => c.toBlob(res, 'image/png'));
+  const dl = (blob, name) => { const a = el('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+  async function render(){ const my = ++run; if (st.week == null) return; snap = await S.week(st.week); const out = await S.slides(snap, st); if (my !== run) return; made = out; const G = $('grid'); G.textContent = '';
+    $('warn').style.display = snap.sample ? 'block' : 'none'; $('note').textContent = `${snap.themeName}, ${S.dates(snap)}. ${snap.entries} tanks entered. ${out.length} pictures at ${S.FORMATS[st.format][0]} x ${S.FORMATS[st.format][1]}.`;
+    out.forEach((o, i) => { const f = el('figure'), cap = el('figcaption'), b = el('button', '', 'Download'); b.type = 'button'; b.onclick = async () => dl(await blobOf(o.canvas), fname(String(i + 1).padStart(2, '0') + '-' + o.k)); cap.append(el('span', '', (i + 1) + '. ' + o.label), b); f.append(o.canvas, cap); G.appendChild(f); });
+    $('cap').value = S.caption(snap, st); }
+  $('names').checked = st.names; $('scores').checked = st.scores; $('names').onchange = e => { st.names = e.target.checked; save(); render(); }; $('scores').onchange = e => { st.scores = e.target.checked; save(); render(); };
+  seg($('formats'), Object.entries(S.FORMATS).map(([k, v]) => [k, v[2]]), 'format'); seg($('styles'), Object.entries(S.STYLES).map(([k, v]) => [k, v.name]), 'style');
+  $('zip').onclick = async () => { if (!made.length) return; const files = []; for (let i = 0; i < made.length; i++){ const b = await blobOf(made[i].canvas); files.push({name: fname(String(i + 1).padStart(2, '0') + '-' + made[i].k), data: new Uint8Array(await b.arrayBuffer())}); } files.push({name: 'caption.txt', data: new TextEncoder().encode($('cap').value)}); dl(S.zip(files), `fin-and-fern-show-w${snap.week}-${st.format}.zip`); };
+  $('each').onclick = async () => { for (let i = 0; i < made.length; i++){ dl(await blobOf(made[i].canvas), fname(String(i + 1).padStart(2, '0') + '-' + made[i].k)); await new Promise(r => setTimeout(r, 350)); } };
+  $('copy').onclick = async () => { const t = $('cap'); try { await navigator.clipboard.writeText(t.value); } catch (e){ t.select(); document.execCommand('copy'); } $('copy').textContent = 'Copied'; setTimeout(() => { $('copy').textContent = 'Copy'; }, 1400); };
+  S.index().then(async ix => { const list = []; for (const wk of ix.weeks.slice(0, 10)){ const s = await S.week(wk); list.push([wk, s.themeName + ' \u00b7 ' + S.dates(s)]); } st.week = ix.latest; seg($('weeks'), list, 'week'); render(); })
+   .catch(() => { $('grid').appendChild(el('p', 'note', 'No snapshots yet. Run tools/snapshot.mjs first.')); });
+  window.__studio = {st, get made(){ return made; }, render};
+})();
+</script>
+</body>
+</html>
